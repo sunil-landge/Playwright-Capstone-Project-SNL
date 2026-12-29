@@ -1,0 +1,25 @@
+
+
+{
+  "account": {
+    "address": "101 Testing Way",
+    "country": "India",
+    "state": "Maharashtra",
+    "city": "Nagpur",
+    "zipcode": "123456",
+    "mobile": "9999999999"
+  },
+  "invalidLogin": { "email": "invalid.user@example.com", "password": "WrongPass@1" },
+  "product": { "id": "1", "searchTerm": "Top" },
+  "payment": {
+    "nameOnCard": "Test 123",
+    "cardNumber": "4111111111111111",
+    "cvc": "123",
+    "expiryMonth": "12",
+    "expiryYear": "2030"
+  },
+  "contactCases": [
+    { "name": "Test User 1", "email": "test1@example.com", "subject": "Order query", "message": "Where is my order?" },
+    { "name": "Test User 2", "email": "test2@example.com", "subject": "Feedback", "message": "Great website, thanks!" }
+  ]
+}
